@@ -1,5 +1,5 @@
 import * as THREE from "three";
-import "./index.css";
+import "../../src/index.css";
 const scene = new THREE.Scene();
 const camera = new THREE.PerspectiveCamera(
   75,
