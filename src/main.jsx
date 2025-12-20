@@ -1,6 +1,7 @@
 import * as THREE from "three";
 import { FontLoader, TextGeometry } from "three/examples/jsm/Addons.js";
 import GUI from "three/examples/jsm/libs/lil-gui.module.min.js";
+import "./index.css";
 
 THREE.Cache.enabled = true;
 
